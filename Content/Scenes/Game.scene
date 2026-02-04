@@ -18,6 +18,27 @@
 			}
 		},
 		{
+			"ID": "3f60c59743dd4c29e297cba6184c80d6",
+			"TypeName": "FlaxEngine.EmptyActor",
+			"ParentID": "d6c9d62a4d64c44b57e5878a302c07ac",
+			"Name": "PlayerSpawner",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": 86.02641296386719,
+					"Z": 0.0
+				}
+			}
+		},
+		{
+			"ID": "e4373d7a4bdb4d5d11fb78ba27b34561",
+			"TypeName": "Game.PlayerSpawner",
+			"ParentID": "3f60c59743dd4c29e297cba6184c80d6",
+			"V": {
+	"_prefab": "d5b2de4d426ea117c7f7778c63283998"
+}
+		},
+		{
 			"ID": "c7ee905a46a19be8d2eda79f63bd0fb8",
 			"TypeName": "FlaxEngine.DirectionalLight",
 			"ParentID": "d6c9d62a4d64c44b57e5878a302c07ac",
@@ -83,23 +104,10 @@
 			}
 		},
 		{
-			"ID": "8c3556ce4fd0fa779317a9bcd5a48404",
-			"TypeName": "FlaxEngine.Camera",
-			"ParentID": "d6c9d62a4d64c44b57e5878a302c07ac",
-			"Name": "Camera",
-			"Transform": {
-				"Translation": {
-					"X": 0.0,
-					"Y": 150.0,
-					"Z": -300.0
-				}
-			}
-		},
-		{
-			"ID": "62b48dfb423f97587e0670be52778d9a",
-			"TypeName": "FlaxEngine.AudioListener",
-			"ParentID": "8c3556ce4fd0fa779317a9bcd5a48404",
-			"Name": "Audio Listener"
+			"ID": "0ce43b7a4d40078c4506b981e11a14b4",
+			"TypeName": "FlaxEngine.BoxCollider",
+			"ParentID": "4aac4e2b4729704ed374e1b677c0202b",
+			"Name": "BoxCollider"
 		}
 	]
 }

@@ -18,6 +18,19 @@
 		"Height": 50.0
 	},
 	{
+		"ID": "ab8cef5449fdb1c9b130e6a6015e3fe2",
+		"TypeName": "FlaxEngine.Networking.NetworkTransform",
+		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e"
+	},
+	{
+		"ID": "ad95ef234b580418d22c539c7ac96716",
+		"TypeName": "Character.Movement",
+		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e",
+		"V": {
+	"_character": "a9b9cd9c4c0a77f0f8af3db67bde543e"
+}
+	},
+	{
 		"ID": "58d2d773474179d2947db99cc6aa9455",
 		"TypeName": "FlaxEngine.StaticModel",
 		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e",
@@ -39,6 +52,19 @@
 					"ReceiveDecals": true
 				}
 			]
+		}
+	},
+	{
+		"ID": "e9af0b03497aa4578a6c3a97f4354dca",
+		"TypeName": "FlaxEngine.Camera",
+		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e",
+		"Name": "Camera",
+		"Transform": {
+			"Translation": {
+				"X": 0.0,
+				"Y": 35.69268798828125,
+				"Z": 21.923751831054688
+			}
 		}
 	}
 ]

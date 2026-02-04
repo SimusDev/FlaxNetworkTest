@@ -83,26 +83,7 @@
 			}
 		},
 		{
-			"ID": "3ab612d8477d604c5dc6e4905fa2374c",
-			"TypeName": "FlaxEngine.Camera",
-			"ParentID": "7d431573499de77a0e55688629cb2772",
-			"Name": "Camera",
-			"Transform": {
-				"Translation": {
-					"X": 0.0,
-					"Y": 150.0,
-					"Z": -300.0
-				}
-			}
-		},
-		{
-			"ID": "e73e16194d81ea0d987455adcdddab87",
-			"TypeName": "FlaxEngine.AudioListener",
-			"ParentID": "3ab612d8477d604c5dc6e4905fa2374c",
-			"Name": "Audio Listener"
-		},
-		{
-			"ID": "a5cf900f42fc83c6922a808d77a899ad",
+			"ID": "fa02cbf34c5c695b3c53d38271d848a1",
 			"PrefabID": "1c224da248496006d116fba744c3d1aa",
 			"PrefabObjectID": "6db4d15e41979e7924311689705ef6b8",
 			"ParentID": "7d431573499de77a0e55688629cb2772",
@@ -110,38 +91,59 @@
 			"V": {}
 		},
 		{
-			"ID": "4d9840b244aac1fa3f455486b25f7b7a",
+			"ID": "09dd09434f2ea506553c41a506ad246d",
+			"PrefabID": "1c224da248496006d116fba744c3d1aa",
+			"PrefabObjectID": "bea974b2466cae717ec936aefee8c4e2",
+			"ParentID": "fa02cbf34c5c695b3c53d38271d848a1",
+			"V": {}
+		},
+		{
+			"ID": "7597b8d44ebeb6273eccbbb08a092d64",
 			"PrefabID": "1c224da248496006d116fba744c3d1aa",
 			"PrefabObjectID": "40d204f84eb4ba445ed37981b9ee241e",
-			"ParentID": "a5cf900f42fc83c6922a808d77a899ad",
+			"ParentID": "fa02cbf34c5c695b3c53d38271d848a1",
 			"Transform": {
 				"Translation": {
 					"X": 650.8370361328125,
-					"Y": 431.0,
+					"Y": 346.2310485839844,
 					"Z": 0.0
 				}
 			},
 			"Data": {}
 		},
 		{
-			"ID": "b7b2f2a945665f5b209bd28e54582490",
+			"ID": "6067bbce40bf3d1ef87567855cc968f5",
 			"PrefabID": "1c224da248496006d116fba744c3d1aa",
 			"PrefabObjectID": "68158d68487e3c8b7ccc09894043826a",
-			"ParentID": "4d9840b244aac1fa3f455486b25f7b7a",
+			"ParentID": "7597b8d44ebeb6273eccbbb08a092d64",
 			"Data": {}
 		},
 		{
-			"ID": "32e0bd144426b39b8df6f9aeada5cf17",
+			"ID": "188e7d6e4e4aa466f180cea84958dc91",
+			"PrefabID": "1c224da248496006d116fba744c3d1aa",
+			"PrefabObjectID": "f60801684463a0a60fc5a2a2fdf02edd",
+			"ParentID": "7597b8d44ebeb6273eccbbb08a092d64",
+			"Data": {}
+		},
+		{
+			"ID": "48722e2f411840acd87f4db559fdd3ea",
+			"PrefabID": "1c224da248496006d116fba744c3d1aa",
+			"PrefabObjectID": "3ee9f7d544f31422bc2813bd58bf924a",
+			"ParentID": "7597b8d44ebeb6273eccbbb08a092d64",
+			"Data": {}
+		},
+		{
+			"ID": "c02aaac547f4fa5600696c96876578cb",
 			"PrefabID": "1c224da248496006d116fba744c3d1aa",
 			"PrefabObjectID": "c3dfbd5f4fad0f0c266870ad8adafce6",
-			"ParentID": "4d9840b244aac1fa3f455486b25f7b7a",
+			"ParentID": "7597b8d44ebeb6273eccbbb08a092d64",
 			"Data": {}
 		},
 		{
-			"ID": "7f1f2d1a46cf893fa44ea09d05d14681",
+			"ID": "30d3bc124dc088b7c8d150abd2d01ad7",
 			"PrefabID": "1c224da248496006d116fba744c3d1aa",
 			"PrefabObjectID": "fd93eb36440372b3fc20a29292c1b25b",
-			"ParentID": "4d9840b244aac1fa3f455486b25f7b7a",
+			"ParentID": "7597b8d44ebeb6273eccbbb08a092d64",
 			"Data": {}
 		}
 	]

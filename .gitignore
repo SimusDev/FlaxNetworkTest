@@ -1,4 +1,10 @@
 
+.vscode/
+Binaries/
+Cache/
+Logs/
+Output/
+
 # Ignore Visual Studio project files (generated locally)
 *.csproj
 *.sln
