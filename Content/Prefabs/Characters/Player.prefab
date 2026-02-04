@@ -1,0 +1,45 @@
+{
+	"ID": "d5b2de4d426ea117c7f7778c63283998",
+	"TypeName": "FlaxEngine.Prefab",
+	"EngineBuild": 6802,
+	"Data": [
+	{
+		"ID": "a9b9cd9c4c0a77f0f8af3db67bde543e",
+		"TypeName": "FlaxEngine.CharacterController",
+		"Name": "CharacterController",
+		"Transform": {
+			"Translation": {
+				"X": 0.0,
+				"Y": 52.38855743408203,
+				"Z": 0.0
+			}
+		},
+		"Radius": 25.0,
+		"Height": 50.0
+	},
+	{
+		"ID": "58d2d773474179d2947db99cc6aa9455",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e",
+		"Name": "StaticModel",
+		"Transform": {
+			"Translation": {
+				"X": 0.0,
+				"Y": -49.91298294067383,
+				"Z": 0.0
+			}
+		},
+		"Model": "3f82e57744f57c28285150b646ad2198",
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				}
+			]
+		}
+	}
+]
+}

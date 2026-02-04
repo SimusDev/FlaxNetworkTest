@@ -1,0 +1,401 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "FlaxNetworkTest|Editor.Windows.Debug|x64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=x64",
+				"-configuration=Debug",
+				"-platform=Windows",
+				"-buildTargets=GameEditorTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Editor.Windows.Debug|ARM64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=ARM64",
+				"-configuration=Debug",
+				"-platform=Windows",
+				"-buildTargets=GameEditorTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Editor.Windows.Development|x64",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=x64",
+				"-configuration=Development",
+				"-platform=Windows",
+				"-buildTargets=GameEditorTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Editor.Windows.Development|ARM64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=ARM64",
+				"-configuration=Development",
+				"-platform=Windows",
+				"-buildTargets=GameEditorTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Editor.Windows.Release|x64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=x64",
+				"-configuration=Release",
+				"-platform=Windows",
+				"-buildTargets=GameEditorTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Editor.Windows.Release|ARM64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=ARM64",
+				"-configuration=Release",
+				"-platform=Windows",
+				"-buildTargets=GameEditorTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Windows.Debug|x64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=x64",
+				"-configuration=Debug",
+				"-platform=Windows",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Windows.Debug|Win32",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=Win32",
+				"-configuration=Debug",
+				"-platform=Windows",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Windows.Debug|ARM64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=ARM64",
+				"-configuration=Debug",
+				"-platform=Windows",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Windows.Development|x64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=x64",
+				"-configuration=Development",
+				"-platform=Windows",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Windows.Development|Win32",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=Win32",
+				"-configuration=Development",
+				"-platform=Windows",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Windows.Development|ARM64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=ARM64",
+				"-configuration=Development",
+				"-platform=Windows",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Windows.Release|x64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=x64",
+				"-configuration=Release",
+				"-platform=Windows",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Windows.Release|Win32",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=Win32",
+				"-configuration=Release",
+				"-platform=Windows",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Windows.Release|ARM64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=ARM64",
+				"-configuration=Release",
+				"-platform=Windows",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Android.Debug|ARM64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=ARM64",
+				"-configuration=Debug",
+				"-platform=Android",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Android.Development|ARM64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=ARM64",
+				"-configuration=Development",
+				"-platform=Android",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		},
+		{
+			"label": "FlaxNetworkTest|Game.Android.Release|ARM64",
+			"group": {
+				"kind": "build",
+				"isDefault": false
+			},
+			"command": "..\\..\\..\\Games\\Flax_1.11\\Binaries\\Tools\\Flax.Build",
+			"args": [
+				"-build",
+				"-log",
+				"-mutex",
+				"\\\"-workspace=D:\\.GITHUB\\flax\\FlaxNetworkTest\\\"",
+				"-arch=ARM64",
+				"-configuration=Release",
+				"-platform=Android",
+				"-buildTargets=GameTarget"
+			],
+			"type": "shell",
+			"options": {
+				"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest"
+			}
+		}
+	]
+}

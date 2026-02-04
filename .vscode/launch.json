@@ -1,0 +1,260 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Editor.Windows.Debug|x64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Editor.Windows.Debug|x64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win64\\Debug\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Editor.Windows.Debug|ARM64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Editor.Windows.Debug|ARM64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win32\\Debug\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Editor.Windows.Development|x64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Editor.Windows.Development|x64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win64\\Development\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Editor.Windows.Development|ARM64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Editor.Windows.Development|ARM64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win32\\Development\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Editor.Windows.Release|x64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Editor.Windows.Release|x64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win64\\Release\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Editor.Windows.Release|ARM64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Editor.Windows.Release|ARM64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win32\\Release\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Windows.Debug|x64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Windows.Debug|x64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win64\\Debug\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Windows.Debug|Win32 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Windows.Debug|Win32",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win32\\Debug\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Windows.Debug|ARM64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Windows.Debug|ARM64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win32\\Debug\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Windows.Development|x64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Windows.Development|x64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win64\\Development\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Windows.Development|Win32 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Windows.Development|Win32",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win32\\Development\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Windows.Development|ARM64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Windows.Development|ARM64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win32\\Development\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Windows.Release|x64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Windows.Release|x64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win64\\Release\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Windows.Release|Win32 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Windows.Release|Win32",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win32\\Release\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Windows.Release|ARM64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Windows.Release|ARM64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\Games\\Flax_1.11\\Binaries\\Editor\\Win32\\Release\\FlaxEditor",
+			"args": [
+				"-project",
+				"D:\\.GITHUB\\flax\\FlaxNetworkTest",
+				"-skipCompile"
+			],
+			"stopAtEntry": false,
+			"externalConsole": true
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Android.Debug|ARM64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Android.Debug|ARM64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\.GITHUB\\flax\\FlaxNetworkTest\\Binaries\\GameTarget\\Android\\ARM64\\Debug\\libFlaxNetworkTest.so"
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Android.Development|ARM64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Android.Development|ARM64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\.GITHUB\\flax\\FlaxNetworkTest\\Binaries\\GameTarget\\Android\\ARM64\\Development\\libFlaxNetworkTest.so"
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest|Game.Android.Release|ARM64 (C#)",
+			"request": "launch",
+			"preLaunchTask": "FlaxNetworkTest|Game.Android.Release|ARM64",
+			"cwd": "D:\\.GITHUB\\flax\\FlaxNetworkTest",
+			"program": "D:\\.GITHUB\\flax\\FlaxNetworkTest\\Binaries\\GameTarget\\Android\\ARM64\\Release\\libFlaxNetworkTest.so"
+		},
+		{
+			"type": "coreclr",
+			"name": "FlaxNetworkTest (C# Attach Editor)",
+			"request": "attach",
+			"processName": "FlaxEditor"
+		}
+	]
+}

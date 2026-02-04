@@ -1,0 +1,21 @@
+{
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"gulp.autoDetect": "off",
+		"jake.autoDetect": "off",
+		"grunt.autoDetect": "off",
+		"omnisharp.useModernNet": true,
+		"dotnet.defaultSolution": "FlaxNetworkTest.sln"
+	},
+	"folders": [
+		{
+			"name": "FlaxNetworkTest",
+			"path": "."
+		},
+		{
+			"name": "Flax",
+			"path": "D:\\Games\\Flax_1.11"
+		}
+	]
+}

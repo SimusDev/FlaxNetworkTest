@@ -1,0 +1,11 @@
+﻿{
+  "profiles": {
+    "BuildScripts": {
+      "commandName": "Executable",
+      "workingDirectory": "D:/.GITHUB/flax/FlaxNetworkTest",
+      "executablePath": "D:/Games/Flax_1.11/Binaries/Editor/Win64/Development/FlaxEditor.exe",
+      "commandLineArgs": "-project \"D:/.GITHUB/flax/FlaxNetworkTest\"",
+      "nativeDebugging": false
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+	"ID": "7d431573499de77a0e55688629cb2772",
+	"TypeName": "FlaxEngine.SceneAsset",
+	"EngineBuild": 6802,
+	"Data": [
+		{
+			"ID": "7d431573499de77a0e55688629cb2772",
+			"TypeName": "FlaxEngine.Scene",
+			"LightmapSettings": {
+				"IndirectLightingIntensity": 1.0,
+				"GlobalObjectsScale": 1.0,
+				"ChartsPadding": 3,
+				"AtlasSize": 1024,
+				"BounceCount": 1,
+				"CompressLightmaps": true,
+				"UseGeometryWithNoMaterials": true,
+				"Quality": 10
+			}
+		},
+		{
+			"ID": "34299224419672c57bbed78306a34b98",
+			"TypeName": "FlaxEngine.DirectionalLight",
+			"ParentID": "7d431573499de77a0e55688629cb2772",
+			"Name": "Sun",
+			"Transform": {
+				"Translation": {
+					"X": 40.0,
+					"Y": 160.0,
+					"Z": 0.0
+				},
+				"Orientation": {
+					"X": 0.3826834559440613,
+					"Y": 0.0,
+					"Z": 0.0,
+					"W": 0.9238795042037964
+				}
+			}
+		},
+		{
+			"ID": "d7280e164714f4d1e9d2278faf64ab2b",
+			"TypeName": "FlaxEngine.Sky",
+			"ParentID": "7d431573499de77a0e55688629cb2772",
+			"Name": "Sky",
+			"Transform": {
+				"Translation": {
+					"X": 40.0,
+					"Y": 150.0,
+					"Z": 0.0
+				}
+			},
+			"Sun": "34299224419672c57bbed78306a34b98"
+		},
+		{
+			"ID": "cb57a97c41b6d865b4a34985c31a3af5",
+			"TypeName": "FlaxEngine.SkyLight",
+			"ParentID": "7d431573499de77a0e55688629cb2772",
+			"Name": "SkyLight",
+			"Brightness": 2.5,
+			"CustomTexture": "c54410104ff39427bc11e5bc761d66b0"
+		},
+		{
+			"ID": "1c71bee1451e7dd354c98590508c8d82",
+			"TypeName": "FlaxEngine.StaticModel",
+			"ParentID": "7d431573499de77a0e55688629cb2772",
+			"Name": "Floor",
+			"Transform": {
+				"Scale": {
+					"X": 4.0,
+					"Y": 0.5,
+					"Z": 4.0
+				}
+			},
+			"Model": "b43f0f8f4aaba3f3156896a5a22ba493",
+			"Buffer": {
+				"Entries": [
+					{
+						"Material": "1771b53343d461faacdf2c8581b1fdbb",
+						"ShadowsMode": 3,
+						"Visible": true,
+						"ReceiveDecals": true
+					}
+				]
+			}
+		},
+		{
+			"ID": "3ab612d8477d604c5dc6e4905fa2374c",
+			"TypeName": "FlaxEngine.Camera",
+			"ParentID": "7d431573499de77a0e55688629cb2772",
+			"Name": "Camera",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": 150.0,
+					"Z": -300.0
+				}
+			}
+		},
+		{
+			"ID": "e73e16194d81ea0d987455adcdddab87",
+			"TypeName": "FlaxEngine.AudioListener",
+			"ParentID": "3ab612d8477d604c5dc6e4905fa2374c",
+			"Name": "Audio Listener"
+		},
+		{
+			"ID": "a5cf900f42fc83c6922a808d77a899ad",
+			"PrefabID": "1c224da248496006d116fba744c3d1aa",
+			"PrefabObjectID": "6db4d15e41979e7924311689705ef6b8",
+			"ParentID": "7d431573499de77a0e55688629cb2772",
+			"Name": "MainMenu",
+			"V": {}
+		},
+		{
+			"ID": "4d9840b244aac1fa3f455486b25f7b7a",
+			"PrefabID": "1c224da248496006d116fba744c3d1aa",
+			"PrefabObjectID": "40d204f84eb4ba445ed37981b9ee241e",
+			"ParentID": "a5cf900f42fc83c6922a808d77a899ad",
+			"Transform": {
+				"Translation": {
+					"X": 650.8370361328125,
+					"Y": 431.0,
+					"Z": 0.0
+				}
+			},
+			"Data": {}
+		},
+		{
+			"ID": "b7b2f2a945665f5b209bd28e54582490",
+			"PrefabID": "1c224da248496006d116fba744c3d1aa",
+			"PrefabObjectID": "68158d68487e3c8b7ccc09894043826a",
+			"ParentID": "4d9840b244aac1fa3f455486b25f7b7a",
+			"Data": {}
+		},
+		{
+			"ID": "32e0bd144426b39b8df6f9aeada5cf17",
+			"PrefabID": "1c224da248496006d116fba744c3d1aa",
+			"PrefabObjectID": "c3dfbd5f4fad0f0c266870ad8adafce6",
+			"ParentID": "4d9840b244aac1fa3f455486b25f7b7a",
+			"Data": {}
+		},
+		{
+			"ID": "7f1f2d1a46cf893fa44ea09d05d14681",
+			"PrefabID": "1c224da248496006d116fba744c3d1aa",
+			"PrefabObjectID": "fd93eb36440372b3fc20a29292c1b25b",
+			"ParentID": "4d9840b244aac1fa3f455486b25f7b7a",
+			"Data": {}
+		}
+	]
+}
