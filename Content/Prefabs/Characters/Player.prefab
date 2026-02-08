@@ -18,17 +18,35 @@
 		"Height": 50.0
 	},
 	{
+		"ID": "92d6acf545137cf3681295a51e4a1908",
+		"TypeName": "Character.Playable",
+		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e",
+		"V": {}
+	},
+	{
 		"ID": "ab8cef5449fdb1c9b130e6a6015e3fe2",
 		"TypeName": "FlaxEngine.Networking.NetworkTransform",
 		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e"
 	},
 	{
-		"ID": "ad95ef234b580418d22c539c7ac96716",
+		"ID": "5a30a02649b36de1a144078b8b7a7668",
 		"TypeName": "Character.Movement",
 		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e",
+		"V": {}
+	},
+	{
+		"ID": "601e08d14008662acb045abe09031648",
+		"TypeName": "Character.Camera",
+		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e",
 		"V": {
-	"_character": "a9b9cd9c4c0a77f0f8af3db67bde543e"
+	"_cameraActor": "e9af0b03497aa4578a6c3a97f4354dca"
 }
+	},
+	{
+		"ID": "9c19c6b0449a599b8ef4bbbecec877ad",
+		"TypeName": "Entity.Health",
+		"ParentID": "a9b9cd9c4c0a77f0f8af3db67bde543e",
+		"V": {}
 	},
 	{
 		"ID": "58d2d773474179d2947db99cc6aa9455",

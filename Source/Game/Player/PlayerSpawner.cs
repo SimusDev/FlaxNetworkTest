@@ -17,6 +17,8 @@ public class PlayerSpawner : Script
 
     public override void OnStart()
     {
+        NetworkReplicator.EnableLog = true;
+        
         if (NetworkManager.IsServer || NetworkManager.IsHost)
         {
             foreach(NetworkClient client in NetworkManager.Clients)
@@ -42,7 +44,6 @@ public class PlayerSpawner : Script
         Actor actor = PrefabManager.SpawnPrefab(_prefab);
         actor.Position = Actor.Position;
         _players[clientId] = actor;
-        actor.GetScript<Character.Movement>().isLocal = true;
         NetworkReplicator.SpawnObject(actor);
 
     }

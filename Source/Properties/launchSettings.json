@@ -1,5 +1,26 @@
 ﻿{
   "profiles": {
+    "Resources": {
+      "commandName": "Executable",
+      "workingDirectory": "D:/.GITHUB/flax/FlaxNetworkTest",
+      "executablePath": "D:/Games/Flax_1.11/Binaries/Editor/Win64/Development/FlaxEditor.exe",
+      "commandLineArgs": "-project \"D:/.GITHUB/flax/FlaxNetworkTest\"",
+      "nativeDebugging": false
+    },
+    "Character": {
+      "commandName": "Executable",
+      "workingDirectory": "D:/.GITHUB/flax/FlaxNetworkTest",
+      "executablePath": "D:/Games/Flax_1.11/Binaries/Editor/Win64/Development/FlaxEditor.exe",
+      "commandLineArgs": "-project \"D:/.GITHUB/flax/FlaxNetworkTest\"",
+      "nativeDebugging": false
+    },
+    "Entity": {
+      "commandName": "Executable",
+      "workingDirectory": "D:/.GITHUB/flax/FlaxNetworkTest",
+      "executablePath": "D:/Games/Flax_1.11/Binaries/Editor/Win64/Development/FlaxEditor.exe",
+      "commandLineArgs": "-project \"D:/.GITHUB/flax/FlaxNetworkTest\"",
+      "nativeDebugging": false
+    },
     "Game": {
       "commandName": "Executable",
       "workingDirectory": "D:/.GITHUB/flax/FlaxNetworkTest",
